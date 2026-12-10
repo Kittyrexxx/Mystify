@@ -1,4 +1,5 @@
 /target
-**/*.exe
-**/*.bat
+Cargo.lock
+*.exe
+*.pdb
 .DS_Store
